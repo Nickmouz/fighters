@@ -1,0 +1,5 @@
+﻿Build started at 5:20 μμ...
+1>------ Build started: Project: fighters, Configuration: Debug x64 ------
+1>  fighters.c
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 5:20 μμ and took 01,354 seconds ==========

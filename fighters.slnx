@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="fighters.vcxproj" Id="29340ee8-abc6-480a-a982-4ac490435ea0" />
+</Solution>
