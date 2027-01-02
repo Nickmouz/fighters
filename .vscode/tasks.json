@@ -1,0 +1,42 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Ghost Rush",
+            "type": "shell",
+            "command": "C:\\Users\\mouxz\\w64devkit\\bin\\gcc.exe",
+            "args": [
+                "src/main.c",
+                "src/assets.c",
+                "src/game.c",
+                "-o",
+                "fighters.exe",
+                "-Wall",
+                "-Wextra",
+                "-std=c17",
+                "-O2",
+                "-Isrc",
+                "-Iexternal/raylib-mingw/include",
+                "-Lexternal/raylib-mingw/lib",
+                "-lraylib",
+                "-lopengl32",
+                "-lgdi32",
+                "-lwinmm"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$gcc",
+            "detail": "Builds Ghost Rush using w64devkit GCC and raylib 6.2"
+        },
+        {
+            "label": "Build and Run Ghost Rush",
+            "type": "shell",
+            "dependsOn": "Build Ghost Rush",
+            "command": ".\\fighters.exe",
+            "group": "test",
+            "problemMatcher": []
+        }
+    ]
+}
